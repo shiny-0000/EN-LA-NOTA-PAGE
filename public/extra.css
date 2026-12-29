@@ -1,0 +1,44 @@
+/* Texto junto al logo */
+header{flex-wrap:wrap}
+.logo{margin-right:0!important}
+.hl{margin-right:auto;font-family:"Bagel Fat One",Impact,sans-serif;font-size:1.15rem;color:var(--ink);background:var(--y);border:2px solid var(--ink);border-radius:99px;padding:.15em .75em;transform:rotate(-2deg);white-space:nowrap;box-shadow:3px 3px 0 var(--p2)}
+@media(max-width:520px){.hl{font-size:.85rem}}
+
+/* Páginas de revista (se usan en la grilla, el visor y el editor) */
+.pg{position:relative;width:100%;aspect-ratio:3/4;overflow:hidden;container-type:inline-size;background:#fff}
+.pg .el{position:absolute;line-height:1.05;white-space:pre-wrap;overflow-wrap:anywhere;font-size:calc(var(--s,6)*1cqw);touch-action:none;user-select:none}
+.pg .el img{display:block;width:100%;pointer-events:none}
+.pg .el.sel{outline:3px dashed var(--p1);outline-offset:4px;cursor:move}
+
+/* Tapas */
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:40px 26px;align-items:start;padding-bottom:20px}
+.mt{cursor:pointer;transform:rotate(var(--r,0));transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.mt:hover,.mt:focus-visible{transform:rotate(0) translateY(-14px) scale(1.03);outline:none}
+.mc{border:4px solid var(--ink);box-shadow:10px 10px 0 var(--p1);background:#fff;overflow:hidden;border-radius:6px}
+.mt h3{font-size:clamp(1.8rem,4vw,3rem);margin:18px 0 8px;text-shadow:3px 3px 0 var(--p3);overflow-wrap:anywhere}
+
+/* Visor de revistas */
+.mv{max-width:1000px;margin:0 auto;text-align:center;position:relative}
+.mv h3{font-size:clamp(2rem,6vw,4.5rem);color:#fff;text-shadow:4px 4px 0 var(--ink);margin:10px 56px 18px}
+.mvs{display:flex;align-items:center;justify-content:center;gap:12px}
+.mvs .btn{font-size:1.6rem;padding:.3em .7em}
+.pgw{width:min(68vw,calc(70vh*.75),560px);border:4px solid var(--ink);box-shadow:12px 12px 0 var(--ink);background:#fff;border-radius:6px;overflow:hidden}
+#mvc{font-weight:800;margin:18px 0 10px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+
+/* Shows */
+.shr{background:#fff;border:3px solid var(--ink);border-radius:26px;box-shadow:8px 8px 0 var(--p2);padding:20px 24px;margin-bottom:24px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;cursor:pointer;transition:transform .25s,background .2s}
+.shr:hover,.shr:focus-visible{transform:translateX(8px) rotate(-.5deg);background:var(--y);outline:none}
+.shr h3{font-size:clamp(2rem,7vw,5.5rem);color:var(--p1);text-shadow:3px 3px 0 var(--ink);overflow-wrap:anywhere;margin-bottom:8px}
+.shr .op{font-weight:800;font-size:1.25rem;margin-bottom:6px}
+@media(max-width:700px){.shr{grid-template-columns:1fr}}
+#ovs .box{max-width:720px}
+.shh{font-size:clamp(2rem,6vw,3.6rem);color:var(--p1);text-shadow:3px 3px 0 var(--ink);margin:6px 40px 10px 0;overflow-wrap:anywhere}
+#shb h4{font-family:"Bagel Fat One",Impact,sans-serif;font-weight:400;font-size:1.6rem;margin:18px 0 6px}
+#shb ol{padding-left:2.2ch;margin:0 0 14px}#shb li{margin:4px 0;font-weight:600}
+#shb .fly{display:block;width:100%;max-height:60vh;object-fit:contain;border:3px solid var(--ink);border-radius:16px;margin-bottom:12px}
+
+/* Editor de revistas */
+.mgcw{max-width:340px}
+#mgcv{border:3px solid var(--ink);box-shadow:6px 6px 0 var(--p3)}
+#mgpr label{margin-top:8px}
